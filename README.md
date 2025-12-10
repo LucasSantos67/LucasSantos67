@@ -1,3 +1,5 @@
-## Hi there 👋
-I'm Lucas, 
+### Hi there 👋
+
+I'm Lucas,  
+
 I study Computer Science at UCLouvain, Belgium.
